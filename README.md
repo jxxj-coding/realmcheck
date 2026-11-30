@@ -23,6 +23,14 @@ alive, documented, tested, and free of banned imports.
 | `has_render` | source defines `func Render(` |
 | `no_banned_imports` | no `os` / `net/http` / `syscall` / `runtime` / `unsafe` imports |
 
+## Demo video
+
+[`realmcheck-demo.mp4`](realmcheck-demo.mp4) (72 s, 1280×720) walks through
+the real Onyx testnet run: auditing the counter realm (score 100),
+deploying the registry realm (height 1534906), publishing Report #0
+(height 1534923), and verifying it on the registry page. Frames are
+rendered from the verified transcript by `scripts/make_video.py`.
+
 ## Live deployment (Onyx testnet)
 
 - Registry realm: [`gno.land/r/g17l82yg3lddxgaufnls053wv8qdhs54cxwr5zzr/realmcheck`](https://latest.testnets.gno.land/r/g17l82yg3lddxgaufnls053wv8qdhs54cxwr5zzr/realmcheck)
