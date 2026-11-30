@@ -109,7 +109,8 @@ def audit(target):
     (passed if ok else failed).append("has_render")
 
     banned = [b for b in BANNED_IMPORTS if b in source_text]
-    ok = not banned
+    # Vacuous pass is misleading: with no source at all, fail this check too.
+    ok = bool(source_text) and not banned
     (passed if ok else failed).append("no_banned_imports")
     details["banned_found"] = banned
 
