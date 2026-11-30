@@ -155,7 +155,7 @@ def submit(report, rpc, key="gnome-dev"):
                           text=True, env=env, timeout=180)
     out = proc.stdout + proc.stderr
     tx_hash = ""
-    match = re.search(r"TX HASH:\s*(\S+)", out)
+    match = re.search(r"TX HASH:[ \t]*([A-Za-z0-9+/=]{10,})", out)
     if match:
         tx_hash = match.group(1)
     return {"exit": proc.returncode, "tx_hash": tx_hash, "output": out.strip()}
